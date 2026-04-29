@@ -1,28 +1,28 @@
 class Voxrouter < Formula
   desc "Official CLI for the VoxRouter TTS API"
   homepage "https://voxrouter.ai"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/voxrouter/cli/releases/download/v#{version}/voxrouter-darwin-arm64"
-      sha256 "adeb6b77563e2996129e497818edb5116d81d119982cd1d2c2bb4daca4f771a9"
+      sha256 "e3ef28f6824ffc3ffc918a379c897f2bb577a1578a6f905e2fede8d1c3eab6fe"
     end
     on_intel do
       url "https://github.com/voxrouter/cli/releases/download/v#{version}/voxrouter-darwin-x64"
-      sha256 "ba08139ef0726d195418c42e04c1404611450b184a7ebedd899b1901628787bb"
+      sha256 "af7c9dfaf253266b97bf42078419f6cbee3a58f34c3bd504322da60607e08f58"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/voxrouter/cli/releases/download/v#{version}/voxrouter-linux-arm64"
-      sha256 "172f9fb654d8550079fdb6dbaf1b31663587e72251db046aeb0a89f7dabad8e4"
+      sha256 "7c475dd5c3393ca1567ebf3d8bea3ff5ac02500c32e26071e1024abe484ae9b1"
     end
     on_intel do
       url "https://github.com/voxrouter/cli/releases/download/v#{version}/voxrouter-linux-x64"
-      sha256 "4ebd176ed519dc8121142ca617c5acfc4c7943cccf54dff6c19000434afbc33a"
+      sha256 "6b1ad35af361a52ba63c0613d2773ff62565f9f090c7e38a610e8d60a4155137"
     end
   end
 
